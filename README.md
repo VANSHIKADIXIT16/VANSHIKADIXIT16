@@ -99,10 +99,10 @@ I'm a Computer Science Engineering student who enjoys turning ideas into working
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=VANSHIKADIXIT16&show_icons=true&hide_border=true&bg_color=FFF5F9&title_color=D6679A&icon_color=7FBFE0&text_color=6B4F5A&ring_color=FFB6D1" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VANSHIKADIXIT16&layout=compact&hide_border=true&bg_color=FFF5F9&title_color=D6679A&text_color=6B4F5A&langs_count=8" width="38%"/>
+<img src="https://github-readme-stats-liard-ten-70.vercel.app/api?username=VANSHIKADIXIT16&show_icons=true&hide_border=true&bg_color=FFF5F9&title_color=D6679A&icon_color=7FBFE0&text_color=6B4F5A&ring_color=FFB6D1" width="48%" alt="GitHub stats"/>
+<img src="https://github-readme-stats-liard-ten-70.vercel.app/api/top-langs/?username=VANSHIKADIXIT16&layout=compact&hide_border=true&bg_color=FFF5F9&title_color=D6679A&text_color=6B4F5A&langs_count=8" width="38%" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=VANSHIKADIXIT16&background=FFF5F9&border=FFD6E8&ring=FF9EC4&fire=FF9EC4&currStreakLabel=6B4F5A&currStreakNum=6B4F5A&sideNums=6B4F5A&sideLabels=6B4F5A&dates=A7A0A5&hide_border=true" width="70%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=VANSHIKADIXIT16&background=FFF5F9&border=FFD6E8&ring=FF9EC4&fire=FF9EC4&currStreakLabel=6B4F5A&currStreakNum=6B4F5A&sideNums=6B4F5A&sideLabels=6B4F5A&dates=A7A0A5&hide_border=true" width="70%" alt="GitHub streak stats"/>
 
 </div>
 
